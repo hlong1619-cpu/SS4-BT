@@ -1,0 +1,23 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  margin: 3px;
+}
+input {
+  width: 600px;
+}
+textarea {
+  width: 600px;
+  height: 90px;
+}
+button {
+  width: 600px;
+  height: 30px;
+  background-color: rgb(27, 221, 85);
+  color: aliceblue;
+}
+
+form {
+  margin: 30px;
+}
